@@ -1,0 +1,10 @@
+Identify the purpose of:
+-Java - This is where application logic located like for example MainActivity.kt
+-res/layout - This is where UI layout where xml located
+-res/values - this is here UI values centralized & reusable.
+
+Where is the UI defined? 
+-res/layout
+
+Where is app logic written?
+In MainActivity.kt files located in Kotlin+Java
